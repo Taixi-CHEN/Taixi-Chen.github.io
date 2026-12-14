@@ -41,7 +41,7 @@ B.Sc in Computer Science and Technology, First Class Honours
 
 <span style="font-size: 0.86em;">Test-Time Logit Prompting for Source-Free Missing Modality Adaptation</span>  
 <span style="font-size: 0.86em;">**Taixi Chen**, Nancy Guo✉️</span>  
-<span style="font-size: 0.86em;">Preprint, 2026 [[paper]](https://arxiv.org/pdf/2609.02039) </span> 
+<span style="font-size: 0.86em;">Preprint, 2026 [[paper]](https://arxiv.org/pdf/2609.02039v2) </span> 
 <br>
 
 <span style="font-size: 0.86em;">Learning from Reliable Latent Prompts for Visual Recognition with Missing Modalities</span>  
